@@ -1,0 +1,29 @@
+{
+  "nextId": 4,
+  "posts": [
+    {
+      "id": 1,
+      "title": "Getting Started with Node.js",
+      "content": "Node.js lets you run JavaScript on the server. In this post we set up our first project.",
+      "author": "Yashmitha",
+      "category": "Backend",
+      "createdDate": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Understanding REST APIs",
+      "content": "REST uses HTTP methods like GET, POST, PUT and DELETE to work with resources.",
+      "author": "Yashmitha",
+      "category": "API",
+      "createdDate": "2026-12-03T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Express Middleware Explained",
+      "content": "Middleware functions run between the request and response and can modify either one.",
+      "author": "Sangeetha",
+      "category": "Backend",
+      "createdDate": "2026-12-05T14:15:00.000Z"
+    }
+  ]
+}
